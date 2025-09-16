@@ -1,0 +1,5 @@
+#!/bin/sh
+
+echo "husky - pre-commit hook started ..."
+
+bunx lint-staged
