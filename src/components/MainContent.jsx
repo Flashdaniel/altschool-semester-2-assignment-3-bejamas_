@@ -1,110 +1,18 @@
+import ProductMainDisplay from "./features/ProductMainDisplay";
+
 function MainContent() {
   return (
-    <main class="container content">
-      <section class="Samurai-King-Resting mb-25" aria-labelledby="card_title">
-        <figure class="card">
-          <div class="card_group-img-title-btn gridbox">
-            <h1 id="card_title" class="card_title font-size-32">
-              Samurai King Resting
-            </h1>
-
-            <div class="card_img-container gridbox">
-              <img
-                class="card_img hero-img align-start"
-                src="/assets/images/hero-img.jpg"
-                srcset="
-                  /assets/images/hero-img.jpg    382w,
-                  /assets/images/hero-img=2.jpg 1290w
-                "
-                sizes="(min-width: 50em), 1290w, 100vw"
-                alt="A cute dog"
-                role="img"
-              />
-              <p class="card_img-caption flexbox align-end">Photo of the day</p>
-            </div>
-
-            <button id="1" class="btn card_btn mt-24">
-              ADD TO CART
-            </button>
-          </div>
-
-          <figcaption class="card_content">
-            <article>
-              <h2 class="card_title about-section font-size-22">
-                About the Samurai King Resting Pets
-              </h2>
-              <p class="card_text font-size-18">
-                So how did the classical Latin become so incoherent? According
-                to McClintock, a 15th century typesetter likely scrambled part
-                of Cicero's De Finibus in order to provide placeholder text to
-                mockup various fonts for a type specimen book.So how did the
-                classical Latin become so incoherent? According to McClintock, a
-                15th century typesetter likely scrambled part of Cicero's De
-                Finibus in order to provide placeholder
-              </p>
-              <p class="card_text font-size-18 mt-24">
-                text to mockup various fonts for a type specimen book.So how did
-                the classical Latin become so incoherent? According to
-                McClintock.
-              </p>
-            </article>
-            <aside class="people-also-buy">
-              <h2 class="card_title font-size-22">People also buy</h2>
-              <section class="people-also-buy_img-container flexbox">
-                <div class="img-container">
-                  <img
-                    class="people-also-buy_img"
-                    src="/assets/images/istanbul-Turkey.svg"
-                    alt="istanbul Turkey"
-                    width="97.57"
-                    height="122.58"
-                    role="img"
-                    loading="lazy"
-                  />
-                </div>
-                <div class="img-container">
-                  <img
-                    class="people-also-buy_img"
-                    src="/assets/images/pexels-photo.svg"
-                    alt="window width flowers"
-                    width="97.57"
-                    height="122.58"
-                    role="img"
-                    loading="lazy"
-                  />
-                </div>
-                <div class="img-container">
-                  <img
-                    class="people-also-buy_img"
-                    src="/assets/images/funny-balloons.svg"
-                    alt="funny balloons"
-                    width="97.57"
-                    height="122.58"
-                    role="img"
-                    loading="lazy"
-                  />
-                </div>
-              </section>
-              <section class="card_product-details">
-                <h2 class="card_title font-size-22 pb-20">Details</h2>
-                <p class="card_text font-size-23 no-text-wrap">
-                  Size: 1020 x 1020 pixel
-                </p>
-                <p class="card_text font-size-22">Size: 15 mb</p>
-              </section>
-            </aside>
-          </figcaption>
-        </figure>
-      </section>
-      <aside class="products" aria-labelledby="products">
-        <section class="products_header flexbox">
-          <h2 id="products" class="products_breadcrums">
-            <span class="products_breadcrum">Photography /</span>
-            <span class="products_breadcrum">Premium Photos</span>
+    <main className="container content">
+      <ProductMainDisplay />
+      <aside className="products" aria-labelledby="products">
+        <section className="products_header flexbox">
+          <h2 id="products" className="products_breadcrums">
+            <span className="products_breadcrum">Photography /</span>
+            <span className="products_breadcrum">Premium Photos</span>
           </h2>
-          <button class="btn icon-btn product_filter-btn">
+          <button className="btn icon-btn product_filter-btn">
             <img
-              class="icon products_filters-icon"
+              className="icon products_filters-icon"
               src="/assets/images/icons/filter-icon.svg"
               alt="filter icon"
               role="img"
@@ -112,8 +20,8 @@ function MainContent() {
               height="29"
             />
           </button>
-          <div class="products_sort-container">
-            <label for="sort" class="sr-only">
+          <div className="products_sort-container">
+            <label for="sort" className="sr-only">
               <img
                 src="/assets/images/icons/sort-arrow-icon.svg"
                 alt="none"
@@ -123,240 +31,256 @@ function MainContent() {
               />
               <span>Sort By</span>
             </label>
-            <select name="sort" id="sort" class="products_sort">
+            <select name="sort" id="sort" className="products_sort">
               <option value="relevance">Price</option>
               <option value="price-low-to-high">Price, low to high</option>
               <option value="price-high-to-low">Price, high to low</option>
               <option value="best-selling">Best selling</option>
             </select>
           </div>
-          <dialog class="product_filter product_dialog-filter">
+          <dialog className="product_filter product_dialog-filter">
             <section>
-              <h2 class="filter-title font-size-34 flexbox">
+              <h2 className="filter-title font-size-34 flexbox">
                 <span>Filter</span>
-                <button class="btn icon-btn filter-close-btn">X</button>
+                <button className="btn icon-btn filter-close-btn">X</button>
               </h2>
-              <ul class="product_category">
-                <li class="product_filter-item gridbox">
+              <ul className="product_category">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="People"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">People</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">People</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="Premium"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Premium</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Premium</span>
                 </li>
-                <li class="product_filter-item gridbox">
-                  <input type="checkbox" class="filter-checkbox" value="Pets" />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Pets</span>
-                </li>
-                <li class="product_filter-item gridbox">
-                  <input type="checkbox" class="filter-checkbox" value="Food" />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Food</span>
-                </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
+                    value="Pets"
+                  />
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Pets</span>
+                </li>
+                <li className="product_filter-item gridbox">
+                  <input
+                    type="checkbox"
+                    className="filter-checkbox"
+                    value="Food"
+                  />
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Food</span>
+                </li>
+                <li className="product_filter-item gridbox">
+                  <input
+                    type="checkbox"
+                    className="filter-checkbox"
                     value="Landmarks"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Landmarks</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Landmarks</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="Cities"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Cities</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Cities</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="Nature"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Nature</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Nature</span>
                 </li>
               </ul>
             </section>
 
             <section>
-              <h2 class="filter-title font-size-34">Price range</h2>
-              <ul class="product_price">
-                <li class="product_filter-item gridbox">
+              <h2 className="filter-title font-size-34">Price range</h2>
+              <ul className="product_price">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="Lower then $20"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Lower than $20</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Lower than $20</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="$20 - $100"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">$20 - $100</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">$20 - $100</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="$100 - $200"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">$100 - $200</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">$100 - $200</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="More than $200"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">More than $200</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">More than $200</span>
                 </li>
               </ul>
             </section>
-            <div class="filter-btn-group flexbox">
-              <button class="btn filter-btn-clear filter-btn-outline btn--outline">
+            <div className="filter-btn-group flexbox">
+              <button className="btn filter-btn-clear filter-btn-outline btn--outline">
                 CLEAR
               </button>
-              <button class="btn filter-btn-save filter-btn">SAVE</button>
+              <button className="btn filter-btn-save filter-btn">SAVE</button>
             </div>
           </dialog>
         </section>
-        <section class="products_list-container flexbox">
-          <div class="product_filter product_none-dialog-filter font-size-18">
+        <section className="products_list-container flexbox">
+          <div className="product_filter product_none-dialog-filter font-size-18">
             <section>
-              <h2 class="filter-title flexbox">
+              <h2 className="filter-title flexbox">
                 <span>Category</span>
               </h2>
-              <ul class="product_category">
-                <li class="product_filter-item gridbox">
+              <ul className="product_category">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="People"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">People</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">People</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="Premium"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Premium</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Premium</span>
                 </li>
-                <li class="product_filter-item gridbox">
-                  <input type="checkbox" class="filter-checkbox" value="Pets" />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Pets</span>
-                </li>
-                <li class="product_filter-item gridbox">
-                  <input type="checkbox" class="filter-checkbox" value="Food" />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Food</span>
-                </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
+                    value="Pets"
+                  />
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Pets</span>
+                </li>
+                <li className="product_filter-item gridbox">
+                  <input
+                    type="checkbox"
+                    className="filter-checkbox"
+                    value="Food"
+                  />
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Food</span>
+                </li>
+                <li className="product_filter-item gridbox">
+                  <input
+                    type="checkbox"
+                    className="filter-checkbox"
                     value="Landmarks"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Landmarks</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Landmarks</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="Cities"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Cities</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Cities</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="Nature"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Nature</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Nature</span>
                 </li>
               </ul>
             </section>
 
             <section>
-              <h2 class="filter-title mb-60">Price range</h2>
-              <ul class="product_price">
-                <li class="product_filter-item gridbox">
+              <h2 className="filter-title mb-60">Price range</h2>
+              <ul className="product_price">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="Lower then $20"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">Lower than $20</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">Lower than $20</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="$20 - $100"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">$20 - $100</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">$20 - $100</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="$100 - $200"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">$100 - $200</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">$100 - $200</span>
                 </li>
-                <li class="product_filter-item gridbox">
+                <li className="product_filter-item gridbox">
                   <input
                     type="checkbox"
-                    class="filter-checkbox"
+                    className="filter-checkbox"
                     value="More than $200"
                   />
-                  <span class="checkbox"></span>
-                  <span class="filter-label">More than $200</span>
+                  <span className="checkbox"></span>
+                  <span className="filter-label">More than $200</span>
                 </li>
               </ul>
             </section>
           </div>
-          <ul class="products_list gridbox" role="list"></ul>
+          <ul className="products_list gridbox" role="list"></ul>
         </section>
-        <section class="pagination flexbox">
-          <button class="btn icon-btn">
+        <section className="pagination flexbox">
+          <button className="btn icon-btn">
             <img
-              class="icon"
+              className="icon"
               src="/assets/images/icons/prev-icon.svg"
               alt="previous icon"
               role="img"
@@ -364,15 +288,15 @@ function MainContent() {
               height="16"
             />
           </button>
-          <ul class="pagination_numbers flexbox">
-            <li class="pagination_number font-size-29">1</li>
-            <li class="pagination_number font-size-29">2</li>
-            <li class="pagination_number--active font-size-29">3</li>
-            <li class="pagination_number font-size-29">4</li>
+          <ul className="pagination_numbers flexbox">
+            <li className="pagination_number font-size-29">1</li>
+            <li className="pagination_number font-size-29">2</li>
+            <li className="pagination_number--active font-size-29">3</li>
+            <li className="pagination_number font-size-29">4</li>
           </ul>
-          <button class="btn icon-btn">
+          <button className="btn icon-btn">
             <img
-              class="icon"
+              className="icon"
               src="/assets/images/icons/next-icon.svg"
               alt="next icon"
               role="img"

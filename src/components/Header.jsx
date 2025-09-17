@@ -1,10 +1,10 @@
 function Header() {
   return (
-    <header class="container main-header">
-      <nav class="main-nav flexbox">
-        <a href="/" class="link logo-link">
+    <header className="container main-header">
+      <nav className="main-nav flexbox">
+        <a href="/" className="link logo-link">
           <img
-            class="logo"
+            className="logo"
             src="/assets/images/Bejamas_.svg"
             alt="BAJAMAS logo"
             role="img"
@@ -12,16 +12,16 @@ function Header() {
             height="19.67"
           />
         </a>
-        <a href="#" class="link shopping-cart icon-btn">
+        <a href="#" className="link shopping-cart icon-btn">
           <img
-            class="icon"
+            className="icon"
             src="/assets/images/icons/shopping-cart.svg"
             alt="shopping cart icon"
             role="img"
             width="32"
             height="32"
           />
-          <span class="count">1</span>
+          <span className="count">1</span>
         </a>
       </nav>
     </header>
