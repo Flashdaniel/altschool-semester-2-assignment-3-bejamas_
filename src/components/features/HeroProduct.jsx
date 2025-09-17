@@ -1,7 +1,7 @@
 import { useState } from "react";
 import PeopleAlsoBuy from "./PeopleAlsoBuy";
 
-function ProductMainDisplay() {
+function HeroProduct() {
   const [productImgs] = useState([
     { img: "istanbul-Turkey.svg", alt: "istanbul Turkey" },
     { img: "pexels-photo.svg", alt: "window width flowers" },
@@ -68,4 +68,4 @@ function ProductMainDisplay() {
   );
 }
 
-export default ProductMainDisplay;
+export default HeroProduct;
