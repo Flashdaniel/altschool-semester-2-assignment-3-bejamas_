@@ -129,7 +129,10 @@ function ProductsContainer({
             height="29"
           />
         </button>
-        <SortSelect />
+        <SortSelect
+          products={products}
+          setFilteredProducts={setFilteredProducts}
+        />
         <FilterDialogForMobile />
       </section>
       <section className="products_list-container flexbox">
