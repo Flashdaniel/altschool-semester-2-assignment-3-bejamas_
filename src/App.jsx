@@ -78,6 +78,7 @@ function App() {
       <Header cart={cart} setCart={setCart} />
       <MainContent
         products={filteredProducts.length ? filteredProducts : products}
+        unDampedProducts={products}
         addToCart={addToCart}
         setFilteredProducts={setFilteredProducts}
       />

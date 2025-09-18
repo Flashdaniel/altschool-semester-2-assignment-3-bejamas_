@@ -5,7 +5,12 @@ import ProductsFilterForDesktop from "./ProductsFilterForDesktop";
 import ProductsList from "./ProductsList";
 import SortSelect from "./SortSelect";
 
-function ProductsContainer({ products = [], addToCart, setFilteredProducts }) {
+function ProductsContainer({
+  products = [],
+  unDampedProducts,
+  addToCart,
+  setFilteredProducts,
+}) {
   useEffect(() => {
     const filterDialog = document.querySelector(".product_dialog-filter");
 
@@ -128,7 +133,10 @@ function ProductsContainer({ products = [], addToCart, setFilteredProducts }) {
         <FilterDialogForMobile />
       </section>
       <section className="products_list-container flexbox">
-        <ProductsFilterForDesktop />
+        <ProductsFilterForDesktop
+          unDampedProducts={unDampedProducts}
+          setFilteredProducts={setFilteredProducts}
+        />
         <ProductsList products={products} addToCart={addToCart} />
       </section>
       <Pagination />

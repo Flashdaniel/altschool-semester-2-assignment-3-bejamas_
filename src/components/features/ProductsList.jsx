@@ -14,9 +14,11 @@ function ProductsList({ products = [], addToCart }) {
                   height="502"
                   loading="lazy"
                 />
-                <span className="card_img-caption align-start">
-                  Best Seller
-                </span>
+                {product.bestSeller && (
+                  <span className="card_img-caption align-start">
+                    Best Seller
+                  </span>
+                )}
               </div>
               <button
                 className="btn card_btn"
