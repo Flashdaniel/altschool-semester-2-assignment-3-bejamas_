@@ -5,7 +5,7 @@ function PeopleAlsoBuy({ productImgs }) {
       <section className="people-also-buy_img-container flexbox">
         {productImgs.map((productImg) => {
           return (
-            <div className="img-container">
+            <div key={productImg.alt} className="img-container">
               <img
                 className="people-also-buy_img"
                 src={`/assets/images/${productImg.img}`}

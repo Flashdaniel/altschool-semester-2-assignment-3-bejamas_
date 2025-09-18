@@ -1,7 +1,7 @@
 import { useState } from "react";
 import PeopleAlsoBuy from "./PeopleAlsoBuy";
 
-function HeroProduct() {
+function HeroProduct({ addToCart }) {
   const [productImgs] = useState([
     { img: "istanbul-Turkey.svg", alt: "istanbul Turkey" },
     { img: "pexels-photo.svg", alt: "window width flowers" },
@@ -23,7 +23,7 @@ function HeroProduct() {
             <img
               className="card_img hero-img align-start"
               src="/assets/images/hero-img.jpg"
-              srcset="
+              srcSet="
                   /assets/images/hero-img.jpg    382w,
                   /assets/images/hero-img=2.jpg 1290w
                 "
@@ -36,7 +36,11 @@ function HeroProduct() {
             </p>
           </div>
 
-          <button id="1" className="btn card_btn mt-24">
+          <button
+            id="1"
+            className="btn card_btn mt-24"
+            onClick={(e) => addToCart(parseInt(e.target.id))}
+          >
             ADD TO CART
           </button>
         </div>
