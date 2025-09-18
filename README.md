@@ -20,7 +20,7 @@ This is the finished design of the for the Bejamas\_ project.
 
 ### Links
 
-- Live Site URL: [url]()
+- Live Site URL: [url](https://bejamas-pro.netlify.app/)
 
 ## My process
 
