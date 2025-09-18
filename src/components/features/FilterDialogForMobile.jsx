@@ -4,9 +4,17 @@ function FilterDialogForMobile() {
   return createPortal(
     <dialog className="product_filter product_dialog-filter">
       <section>
-        <h2 className="filter-title font-size-34 flexbox">
+        <h2
+          className="filter-title font-size-34 flexbox"
+          style={{ display: "flex", justifyContent: "space-between" }}
+        >
           <span>Filter</span>
-          <button className="btn icon-btn filter-close-btn">X</button>
+          <button
+            className="btn icon-btn filter-close-btn"
+            style={{ fontSize: "2rem" }}
+          >
+            X
+          </button>
         </h2>
         <ul className="product_category">
           <li className="product_filter-item gridbox">
@@ -100,7 +108,9 @@ function FilterDialogForMobile() {
         <button className="btn filter-btn-clear filter-btn-outline btn--outline">
           CLEAR
         </button>
-        <button className="btn filter-btn-save filter-btn">SAVE</button>
+        <button className="btn filter-btn-save filter-btn apply-filter-btn">
+          SAVE
+        </button>
       </div>
     </dialog>,
     document.body

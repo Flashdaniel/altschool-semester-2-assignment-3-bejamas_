@@ -4,6 +4,9 @@ import MainContent from "./components/MainContent";
 
 function App() {
   const [cart, setCart] = useState([]);
+  const [filteredProducts, setFilteredProducts] = useState([]);
+
+  // Sample products data
   const [products] = useState([
     {
       id: 1,
@@ -73,7 +76,11 @@ function App() {
   return (
     <>
       <Header cart={cart} setCart={setCart} />
-      <MainContent products={products} addToCart={addToCart} />
+      <MainContent
+        products={filteredProducts.length ? filteredProducts : products}
+        addToCart={addToCart}
+        setFilteredProducts={setFilteredProducts}
+      />
     </>
   );
 }
